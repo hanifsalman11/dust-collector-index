@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/dust-collector-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Oneida Dust Deputy Low-Pro Deluxe CFM, Duct Velocity (FPM) & Static Pressure Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/dust-collector-index/oneida-dust-deputy-low-pro-deluxe-cfm-static-pressure-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/dust-collector-index/oneida-dust-deputy-low-pro-deluxe-cfm-static-pressure-calculator.html</guid>
+      <description>Calculate exact dust collection airflow (350 net CFM / 580 blower CFM), 4.0" duct velocity (4000 FPM), and static pressure loss (5.2" WG) for Oneida Dust Deputy Low-Pro Deluxe.</description>
+    </item>
+    <item>
       <title>Oneida Dust Deputy Bucket CFM, Duct Velocity (FPM) & Static Pressure Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/dust-collector-index/oneida-dust-deputy-bucket-cfm-static-pressure-calculator.html</link>
       <guid>https://hanifsalman11.github.io/dust-collector-index/oneida-dust-deputy-bucket-cfm-static-pressure-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/dust-collector-index/what-dust-collector-do-i-need-cfm-static-pressure-calculator.html</link>
       <guid>https://hanifsalman11.github.io/dust-collector-index/what-dust-collector-do-i-need-cfm-static-pressure-calculator.html</guid>
       <description>Calculate exact dust collection airflow (350 net CFM / 580 blower CFM), 4.0" duct velocity (4000 FPM), and static pressure loss (5.2" WG) for What  Dust Collector Do I Need.</description>
-    </item>
-    <item>
-      <title>Small Shop CFM, Duct Velocity (FPM) & Static Pressure Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/dust-collector-index/small-shop-cfm-static-pressure-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/dust-collector-index/small-shop-cfm-static-pressure-calculator.html</guid>
-      <description>Calculate exact dust collection airflow (350 net CFM / 580 blower CFM), 4.0" duct velocity (4000 FPM), and static pressure loss (5.2" WG) for Small Shop.</description>
     </item>
   </channel>
 </rss>
