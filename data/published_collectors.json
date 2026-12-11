@@ -724,5 +724,16 @@
     "hp": 1.5,
     "sp_wg": 5.2,
     "date": "2026-12-02"
+  },
+  {
+    "collector_name": "Oneida Dust Deputy 2.5 Deluxe Kit",
+    "slug": "oneida-dust-deputy-25-deluxe-kit-cfm-static-pressure-calculator",
+    "title": "Oneida Dust Deputy 2.5 Deluxe Kit CFM, Duct Velocity (FPM) & Static Pressure Calculator (2026)",
+    "description": "Calculate exact dust collection airflow (350 net CFM / 580 blower CFM), 4.0\" duct velocity (4000 FPM), and static pressure loss (5.2\" WG) for Oneida Dust Deputy 2.5 Deluxe Kit.",
+    "duct_in": 4.0,
+    "net_cfm": 350,
+    "hp": 1.5,
+    "sp_wg": 5.2,
+    "date": "2026-12-11"
   }
 ]
